@@ -4,3 +4,9 @@ build/
 *.exe
 .vscode/
 .idea/
+
+# Secrets & Local Credentials
+.env
+.env.*
+*.credentials
+.git-credentials
