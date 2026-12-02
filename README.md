@@ -1,3 +1,5 @@
+[![C Build CI](https://github.com)](https://github.com)
+
 # ⚔️ Roguelike-C
 
 A modular, procedural dungeon crawler (Roguelike) game engine written from scratch in pure **C (C11)** and **SDL2**.
